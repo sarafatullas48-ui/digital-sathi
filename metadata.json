@@ -1,0 +1,6 @@
+{
+  "name": "Digital Sathi",
+  "description": "Digital Sathi — Always With You | সর্বদা আপনার পাশে. A mobile-first digital government services, schemes, job alerts, and secure document locker application.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
